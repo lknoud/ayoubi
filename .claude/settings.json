@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "sentry-skills": {
+      "source": {
+        "source": "github",
+        "repo": "getsentry/skills"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "sentry-skills@sentry-skills": true
+  }
+}
