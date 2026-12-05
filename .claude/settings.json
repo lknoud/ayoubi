@@ -1,13 +1,49 @@
 {
+  "enabledPlugins": {
+    "sentry-skills@sentry-skills": true,
+    "example-skills@anthropic-agent-skills": true,
+    "marketing-skills@marketingskills": true,
+    "financial-analysis@claude-for-financial-services": true,
+    "operations@knowledge-work-plugins": true,
+    "legal@knowledge-work-plugins": true,
+    "superpowers@claude-plugins-official": true
+  },
   "extraKnownMarketplaces": {
     "sentry-skills": {
       "source": {
         "source": "github",
         "repo": "getsentry/skills"
       }
+    },
+    "anthropic-agent-skills": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/skills"
+      }
+    },
+    "marketingskills": {
+      "source": {
+        "source": "github",
+        "repo": "coreyhaines31/marketingskills"
+      }
+    },
+    "claude-for-financial-services": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/financial-services"
+      }
+    },
+    "knowledge-work-plugins": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/knowledge-work-plugins"
+      }
+    },
+    "claude-plugins-official": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/claude-plugins-official"
+      }
     }
-  },
-  "enabledPlugins": {
-    "sentry-skills@sentry-skills": true
   }
 }
