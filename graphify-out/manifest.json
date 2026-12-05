@@ -1,15 +1,20 @@
 {
   ".claude/settings.json": {
-    "mtime": 1796433847.69351,
-    "seen": 1796433873.5229087,
-    "ast_hash": "14c4bacc00b2b6cf8b6e8779f2b3d8ef",
-    "semantic_hash": "14c4bacc00b2b6cf8b6e8779f2b3d8ef",
-    "ast_empty": true
+    "mtime": 1796433880.1960683,
+    "seen": 1796434088.7110703,
+    "ast_hash": "9c260f391a70036b64a6840294f5e591",
+    "semantic_hash": "9c260f391a70036b64a6840294f5e591"
   },
   ".mcp.json": {
     "mtime": 1796433847.69351,
     "seen": 1796433873.5229144,
     "ast_hash": "2756955bcc80746a22cdf2f9fef1fb3e",
     "semantic_hash": "2756955bcc80746a22cdf2f9fef1fb3e"
+  },
+  "README.md": {
+    "mtime": 1796433847.69351,
+    "seen": 1796434088.7110791,
+    "ast_hash": "a127025dd7c4c264f7e37aa1020f3b7d",
+    "semantic_hash": "a127025dd7c4c264f7e37aa1020f3b7d"
   }
 }
