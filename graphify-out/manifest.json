@@ -1,0 +1,15 @@
+{
+  ".claude/settings.json": {
+    "mtime": 1796433847.69351,
+    "seen": 1796433873.5229087,
+    "ast_hash": "14c4bacc00b2b6cf8b6e8779f2b3d8ef",
+    "semantic_hash": "14c4bacc00b2b6cf8b6e8779f2b3d8ef",
+    "ast_empty": true
+  },
+  ".mcp.json": {
+    "mtime": 1796433847.69351,
+    "seen": 1796433873.5229144,
+    "ast_hash": "2756955bcc80746a22cdf2f9fef1fb3e",
+    "semantic_hash": "2756955bcc80746a22cdf2f9fef1fb3e"
+  }
+}

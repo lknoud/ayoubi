@@ -1,0 +1,139 @@
+{
+  "communities": {
+    "0": [
+      "env_var_firecrawl_api_key",
+      "mcp_mcp_server_firecrawl",
+      "mcp_package_firecrawl_mcp"
+    ],
+    "1": [
+      "env_var_perplexity_api_key",
+      "mcp_mcp_server_perplexity",
+      "mcp_package_perplexity_ai_mcp_server"
+    ],
+    "2": [
+      "mcp",
+      "mcp_mcp_server_context7",
+      "mcp_package_upstash_context7_mcp"
+    ],
+    "3": [
+      "mcp_command_npx",
+      "mcp_mcp_server_playwright",
+      "mcp_package_playwright_mcp"
+    ]
+  },
+  "cohesion": {
+    "0": 0.6666666666666666,
+    "1": 0.6666666666666666,
+    "2": 0.6666666666666666,
+    "3": 0.6666666666666666
+  },
+  "gods": [
+    {
+      "id": "mcp_mcp_server_firecrawl",
+      "label": "firecrawl",
+      "degree": 4
+    },
+    {
+      "id": "mcp_mcp_server_perplexity",
+      "label": "perplexity",
+      "degree": 4
+    },
+    {
+      "id": "mcp_command_npx",
+      "label": "npx",
+      "degree": 4
+    },
+    {
+      "id": "mcp_mcp_server_context7",
+      "label": "context7",
+      "degree": 3
+    },
+    {
+      "id": "mcp_mcp_server_playwright",
+      "label": "playwright",
+      "degree": 3
+    },
+    {
+      "id": "env_var_firecrawl_api_key",
+      "label": "FIRECRAWL_API_KEY",
+      "degree": 1
+    },
+    {
+      "id": "mcp_package_firecrawl_mcp",
+      "label": "firecrawl-mcp",
+      "degree": 1
+    },
+    {
+      "id": "env_var_perplexity_api_key",
+      "label": "PERPLEXITY_API_KEY",
+      "degree": 1
+    },
+    {
+      "id": "mcp_package_perplexity_ai_mcp_server",
+      "label": "@perplexity-ai/mcp-server",
+      "degree": 1
+    },
+    {
+      "id": "mcp_package_upstash_context7_mcp",
+      "label": "@upstash/context7-mcp",
+      "degree": 1
+    }
+  ],
+  "surprises": [
+    {
+      "source": "firecrawl",
+      "target": "npx",
+      "source_files": [
+        ".mcp.json",
+        ".mcp.json"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "note": "Bridges community 0 → community 3"
+    },
+    {
+      "source": "perplexity",
+      "target": "npx",
+      "source_files": [
+        ".mcp.json",
+        ".mcp.json"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "note": "Bridges community 1 → community 3"
+    },
+    {
+      "source": "context7",
+      "target": "npx",
+      "source_files": [
+        ".mcp.json",
+        ".mcp.json"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "note": "Bridges community 2 → community 3"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `firecrawl` connect `Firecrawl MCP Server` to `Context7 MCP Config`, `Playwright MCP Server`?",
+      "why": "High betweenness centrality (0.350) - this node is a cross-community bridge."
+    },
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `FIRECRAWL_API_KEY`, `firecrawl-mcp`, `PERPLEXITY_API_KEY` to the rest of the system?",
+      "why": "6 weakly-connected nodes found - possible missing edges."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `perplexity` connect `Perplexity MCP Server` to `Context7 MCP Config`, `Playwright MCP Server`?",
+      "why": "High betweenness centrality (0.350) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `npx` connect `Playwright MCP Server` to `Firecrawl MCP Server`, `Perplexity MCP Server`, `Context7 MCP Config`?",
+      "why": "High betweenness centrality (0.336) - this node is a cross-community bridge."
+    }
+  ]
+}
