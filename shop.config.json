@@ -1,0 +1,26 @@
+{
+  "shop": {
+    "name": "[NOM DU MAGASIN]",
+    "activity": "pièces détachées auto",
+    "city": "Casablanca",
+    "timezone": "Africa/Casablanca",
+    "address": "[ADRESSE DU MAGASIN, Casablanca]",
+    "maps_link": "",
+    "store_hours": "Lundi–Samedi 9h–19h (retrait en magasin)"
+  },
+  "delivery": {
+    "zones": [
+      { "cities": ["Casablanca"], "price": 20, "delay": "24 h" },
+      { "cities": ["Mohammedia", "Rabat", "Salé", "Témara", "Berrechid", "El Jadida", "Settat"], "price": 35, "delay": "24–48 h" }
+    ],
+    "default": { "price": 45, "delay": "48–72 h" },
+    "free_above": 1500,
+    "pickup": true
+  },
+  "payment_methods": ["Paiement à la livraison", "Virement bancaire", "Paiement en magasin"],
+  "policies": [
+    "Les prix sont en dirhams (MAD), TTC.",
+    "Toujours vérifier la compatibilité avec le véhicule avant de confirmer.",
+    "Retour possible sous 7 jours si la pièce n'a pas été montée et est dans son emballage d'origine."
+  ]
+}

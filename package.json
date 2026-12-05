@@ -1,0 +1,25 @@
+{
+  "name": "whatsapp-pieces-agent",
+  "version": "1.0.0",
+  "description": "Agent WhatsApp (Kapso) de vente de pièces détachées, propulsé par Claude",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "chat": "node scripts/chat.js",
+    "check-stock": "node scripts/check-stock.js",
+    "test": "node --test test/*.test.js"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
+    "csv-parse": "^7.0.3",
+    "exceljs": "^4.4.0",
+    "express": "^5.3.0"
+  }
+}
