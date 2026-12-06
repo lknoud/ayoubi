@@ -5,9 +5,16 @@
         "source": "github",
         "repo": "getsentry/skills"
       }
+    },
+    "claude-dashboard": {
+      "source": {
+        "source": "github",
+        "repo": "lknoud/claude-dashboard"
+      }
     }
   },
   "enabledPlugins": {
-    "sentry-skills@sentry-skills": true
+    "sentry-skills@sentry-skills": true,
+    "dashboard@claude-dashboard": true
   }
 }
